@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-oidc-provider-init-hook",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.722Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.597Z",
+      "name": "OidcProviderInitHook",
+      "doc_url": "https://tsed.dev/api/cli-plugin-oidc-provider/types/hooks/class-oidc-provider-init-hook",
+      "package": "b528c8f5-89a8-4e10-a9bd-b7c54369989f",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-oidc-provider/types/hooks/class-oidc-provider-init-hook.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.403Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

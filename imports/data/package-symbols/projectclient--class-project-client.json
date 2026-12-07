@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-project-client",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:32.826Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:52.925Z",
+      "name": "ProjectClient",
+      "doc_url": "https://tsed.dev/api/cli/types/services/class-project-client",
+      "package": "c476d3ec-e282-42db-9b66-50d9880fc345",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli/types/services/class-project-client.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.471Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

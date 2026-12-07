@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "type-command-options",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:29.400Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:49.536Z",
+      "name": "CommandOptions",
+      "doc_url": "https://tsed.dev/api/cli-core/types/interfaces/type-command-options",
+      "package": "c7461f62-25e2-4fcf-aeb0-cc8072cca724",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "type",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-core/types/interfaces/type-command-options.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.486Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

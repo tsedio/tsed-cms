@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "function-resolve-vite-bin-from-package-json-path",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:32.035Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:52.201Z",
+      "name": "resolveViteBinFromPackageJsonPath",
+      "doc_url": "https://tsed.dev/api/cli/types/bin/function-resolve-vite-bin-from-package-json-path",
+      "package": "c476d3ec-e282-42db-9b66-50d9880fc345",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "function",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli/types/bin/function-resolve-vite-bin-from-package-json-path.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.473Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

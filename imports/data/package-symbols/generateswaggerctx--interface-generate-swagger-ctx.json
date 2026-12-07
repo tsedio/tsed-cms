@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "interface-generate-swagger-ctx",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:34.553Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:53.825Z",
+      "name": "GenerateSwaggerCtx",
+      "doc_url": "https://tsed.dev/api/cli-generate-swagger/types/commands/interface-generate-swagger-ctx",
+      "package": "83243249-8d96-4f02-b30e-2e85ffdf5712",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "interface",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-generate-swagger/types/commands/interface-generate-swagger-ctx.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.307Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

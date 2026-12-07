@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-generate-swagger-cmd",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:34.575Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:53.836Z",
+      "name": "GenerateSwaggerCmd",
+      "doc_url": "https://tsed.dev/api/cli-generate-swagger/types/commands/class-generate-swagger-cmd",
+      "package": "83243249-8d96-4f02-b30e-2e85ffdf5712",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-generate-swagger/types/commands/class-generate-swagger-cmd.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.307Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

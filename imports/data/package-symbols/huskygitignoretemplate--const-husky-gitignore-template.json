@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "const-husky-gitignore-template",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.788Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.668Z",
+      "name": "huskyGitignoreTemplate",
+      "doc_url": "https://tsed.dev/api/cli-plugin-oxc/types/templates/const-husky-gitignore-template",
+      "package": "81e2151d-cee8-4da6-baa4-5250e116ba93",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "const",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-oxc/types/templates/const-husky-gitignore-template.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.306Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

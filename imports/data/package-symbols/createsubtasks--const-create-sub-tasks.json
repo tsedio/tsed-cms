@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "const-create-sub-tasks",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:31.783Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:51.565Z",
+      "name": "createSubTasks",
+      "doc_url": "https://tsed.dev/api/cli-tasks/types/const-create-sub-tasks",
+      "package": "055fa823-d7e0-4c25-8c41-2c9f34a4cbba",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "const",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-tasks/types/const-create-sub-tasks.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.087Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

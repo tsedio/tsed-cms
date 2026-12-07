@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-cli-plugin-oidc-provider-module",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.690Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.573Z",
+      "name": "CliPluginOidcProviderModule",
+      "doc_url": "https://tsed.dev/api/cli-plugin-oidc-provider/types/class-cli-plugin-oidc-provider-module",
+      "package": "b528c8f5-89a8-4e10-a9bd-b7c54369989f",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-oidc-provider/types/class-cli-plugin-oidc-provider-module.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.403Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

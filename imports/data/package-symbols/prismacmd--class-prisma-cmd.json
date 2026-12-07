@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-prisma-cmd",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.901Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.740Z",
+      "name": "PrismaCmd",
+      "doc_url": "https://tsed.dev/api/cli-plugin-prisma/types/commands/class-prisma-cmd",
+      "package": "a1275889-28da-4f4e-80e4-ebb407aa9772",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-prisma/types/commands/class-prisma-cmd.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.375Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

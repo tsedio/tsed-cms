@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "function-get-database",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:31.004Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.886Z",
+      "name": "getDatabase",
+      "doc_url": "https://tsed.dev/api/cli-plugin-typeorm/types/utils/function-get-database",
+      "package": "f3fa9d89-3f41-411d-95be-4a70898e0c1a",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "function",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-typeorm/types/utils/function-get-database.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.618Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

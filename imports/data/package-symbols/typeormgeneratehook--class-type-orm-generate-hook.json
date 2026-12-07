@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-type-orm-generate-hook",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.974Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.831Z",
+      "name": "TypeORMGenerateHook",
+      "doc_url": "https://tsed.dev/api/cli-plugin-typeorm/types/hooks/class-type-orm-generate-hook",
+      "package": "f3fa9d89-3f41-411d-95be-4a70898e0c1a",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-typeorm/types/hooks/class-type-orm-generate-hook.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.619Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

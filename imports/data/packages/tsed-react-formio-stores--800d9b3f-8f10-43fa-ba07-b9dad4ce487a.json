@@ -5,16 +5,16 @@
       "id": "800d9b3f-8f10-43fa-ba07-b9dad4ce487a",
       "status": "published",
       "sort": 105,
-      "user_created": null,
-      "date_created": "2025-11-02T17:44:23.075Z",
+      "user_created": "1084f27a-525d-42be-a0a1-26de6e796780",
+      "date_created": "2026-11-01T11:01:42.326Z",
       "user_updated": null,
-      "date_updated": "2026-11-01T09:00:53.667Z",
+      "date_updated": "2026-12-07T12:01:02.512Z",
       "name": "@tsed/react-formio-stores",
       "icon": "",
       "description": "Provide redux stores and action around formio.js API. Written in TypeScript.",
       "tags": [],
       "homepage": "https://github.com/TypedProject/tsed-formio/tree/master/packages/react-formio-stores",
-      "downloads": 28,
+      "downloads": 0,
       "version": "2.3.6",
       "repository": "git+https://github.com/TypedProject/tsed-formio.git",
       "npm": "https://www.npmjs.com/package/@tsed/react-formio-stores",
@@ -22,11 +22,11 @@
       "type": "official",
       "bugs": "https://github.com/TypedProject/tsed-formio/issues",
       "maintainers": [
-        108
+        11
       ]
     }
   ],
-  "exportedAt": "2026-11-01T09:37:36.854Z",
+  "exportedAt": "2026-12-07T12:26:20.742Z",
   "options": {
     "includeRelatedCollections": false,
     "relatedCollectionDepth": 1

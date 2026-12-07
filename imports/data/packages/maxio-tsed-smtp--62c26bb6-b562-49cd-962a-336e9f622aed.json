@@ -1,0 +1,32 @@
+{
+  "collection": "packages",
+  "items": [
+    {
+      "id": "62c26bb6-b562-49cd-962a-336e9f622aed",
+      "status": "published",
+      "sort": null,
+      "user_created": null,
+      "date_created": "2026-11-01T10:00:58.098Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T12:01:10.316Z",
+      "name": "@maxio/tsed-smtp",
+      "icon": null,
+      "description": "Npm TypeScript Package Boilerplate",
+      "tags": null,
+      "homepage": null,
+      "downloads": 0,
+      "version": "0.0.5",
+      "repository": null,
+      "npm": "https://www.npmjs.com/package/@maxio/tsed-smtp",
+      "stars": null,
+      "type": "3rd-party",
+      "bugs": null,
+      "maintainers": []
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:20.658Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

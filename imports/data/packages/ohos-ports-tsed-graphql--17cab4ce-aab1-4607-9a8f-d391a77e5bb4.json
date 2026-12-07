@@ -1,0 +1,32 @@
+{
+  "collection": "packages",
+  "items": [
+    {
+      "id": "17cab4ce-aab1-4607-9a8f-d391a77e5bb4",
+      "status": "published",
+      "sort": null,
+      "user_created": null,
+      "date_created": "2026-11-18T11:01:06.541Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T12:00:58.784Z",
+      "name": "@ohos-ports/tsed-graphql",
+      "icon": null,
+      "description": "GraphQL package for Ts.ED framework, based on Apollo-server-express and Type-graphql",
+      "tags": null,
+      "homepage": "https://github.com/tsedio/tsed/tree/rc/packages/graphql/graphql-legacy",
+      "downloads": 0,
+      "version": "6.102.8-rc.1-beta.1",
+      "repository": "git+https://github.com/ohos-ports/ohos-ports.git",
+      "npm": "https://www.npmjs.com/package/@ohos-ports/tsed-graphql",
+      "stars": 6,
+      "type": "3rd-party",
+      "bugs": "https://github.com/ohos-ports/ohos-ports/issues",
+      "maintainers": []
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:20.661Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

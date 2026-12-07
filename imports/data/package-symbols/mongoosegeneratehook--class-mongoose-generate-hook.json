@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-mongoose-generate-hook",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.650Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.511Z",
+      "name": "MongooseGenerateHook",
+      "doc_url": "https://tsed.dev/api/cli-plugin-mongoose/types/hooks/class-mongoose-generate-hook",
+      "package": "0912258d-4846-4f70-9d12-a783dbadf9b2",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-mongoose/types/hooks/class-mongoose-generate-hook.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.090Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

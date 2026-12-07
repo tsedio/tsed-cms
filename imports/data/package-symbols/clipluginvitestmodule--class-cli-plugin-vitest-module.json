@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-cli-plugin-vitest-module",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:31.016Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.898Z",
+      "name": "CliPluginVitestModule",
+      "doc_url": "https://tsed.dev/api/cli-plugin-vitest/types/class-cli-plugin-vitest-module",
+      "package": "e980376f-e135-419f-b07c-bb959d3b55bf",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-vitest/types/class-cli-plugin-vitest-module.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.543Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

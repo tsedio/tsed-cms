@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-prisma-init-hook",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.875Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.774Z",
+      "name": "PrismaInitHook",
+      "doc_url": "https://tsed.dev/api/cli-plugin-prisma/types/hooks/class-prisma-init-hook",
+      "package": "a1275889-28da-4f4e-80e4-ebb407aa9772",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-plugin-prisma/types/hooks/class-prisma-init-hook.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.376Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

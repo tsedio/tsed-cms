@@ -4,14 +4,15 @@
     {
       "id": "function-normalize-path",
       "status": "published",
-      "user_created": null,
-      "date_created": "2025-11-15T11:08:34.082Z",
+      "user_created": "1084f27a-525d-42be-a0a1-26de6e796780",
+      "date_created": "2026-11-01T11:03:01.503Z",
       "user_updated": null,
-      "date_updated": "2025-11-15T18:06:53.280Z",
+      "date_updated": "2026-12-07T09:58:52.112Z",
       "name": "normalizePath",
-      "doc_url": "https://tsed.dev/api/third-parties/normalize-path/types/function-normalize-path",
-      "package": "8a368a08-650f-4873-a20d-1cf1bd330cb0",
+      "doc_url": "https://tsed.dev/api/cli-testing/types/function-normalize-path",
+      "package": "ef792a1e-1ec5-4c8e-8a53-a1f177ff2c08",
       "versions": [
+        "7.9.1",
         "8.18.2"
       ],
       "deprecated": false,
@@ -19,11 +20,11 @@
         "stable"
       ],
       "type": "function",
-      "markdown_url": "https://tsed.dev/ai/references/api/api/third-parties/normalize-path/types/function-normalize-path.md",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-testing/types/function-normalize-path.md",
       "additional_doc_url": ""
     }
   ],
-  "exportedAt": "2026-11-01T09:37:37.129Z",
+  "exportedAt": "2026-12-07T12:26:21.617Z",
   "options": {
     "includeRelatedCollections": false,
     "relatedCollectionDepth": 1

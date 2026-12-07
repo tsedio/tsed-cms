@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "type-prompt-type",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:31.316Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:51.038Z",
+      "name": "PromptType",
+      "doc_url": "https://tsed.dev/api/cli-prompts/types/interfaces/type-prompt-type",
+      "package": "bd8c66ef-2215-43ce-ae71-be2d0b0e7867",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "type",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-prompts/types/interfaces/type-prompt-type.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.427Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "class-init-fulmine-platform",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-07T09:28:01.554Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:53.235Z",
+      "name": "InitFulminePlatform",
+      "doc_url": "https://tsed.dev/api/cli/types/platforms/supports/class-init-fulmine-platform",
+      "package": "c476d3ec-e282-42db-9b66-50d9880fc345",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "class",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli/types/platforms/supports/class-init-fulmine-platform.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.466Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

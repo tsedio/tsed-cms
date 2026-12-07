@@ -5,16 +5,16 @@
       "id": "97991e43-0f7e-4af5-af11-62a27e45edb0",
       "status": "published",
       "sort": 131,
-      "user_created": null,
-      "date_created": "2025-11-02T17:44:23.571Z",
+      "user_created": "1084f27a-525d-42be-a0a1-26de6e796780",
+      "date_created": "2026-11-01T11:01:30.798Z",
       "user_updated": null,
-      "date_updated": "2026-11-01T09:00:54.777Z",
+      "date_updated": "2026-12-07T12:01:09.393Z",
       "name": "@jojoxd/tsed-auth-expression",
       "icon": "",
       "description": "Add scripting to your authorization",
       "tags": [],
       "homepage": null,
-      "downloads": 14,
+      "downloads": 0,
       "version": "1.0.0",
       "repository": "https://gitlab.jojoxd.nl/jojoxd-npm/tsed/tsed-auth-expression",
       "npm": "https://www.npmjs.com/package/@jojoxd/tsed-auth-expression",
@@ -22,11 +22,11 @@
       "type": "3rd-party",
       "bugs": "https://github.com/jojoxd/BugTracker/issues",
       "maintainers": [
-        135
+        41
       ]
     }
   ],
-  "exportedAt": "2026-11-01T09:37:36.838Z",
+  "exportedAt": "2026-12-07T12:26:20.654Z",
   "options": {
     "includeRelatedCollections": false,
     "relatedCollectionDepth": 1

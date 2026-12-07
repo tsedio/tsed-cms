@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "function-resolve-configuration",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.221Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:50.228Z",
+      "name": "resolveConfiguration",
+      "doc_url": "https://tsed.dev/api/cli-core/types/utils/function-resolve-configuration",
+      "package": "c7461f62-25e2-4fcf-aeb0-cc8072cca724",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "function",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-core/types/utils/function-resolve-configuration.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.491Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

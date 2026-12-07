@@ -1,0 +1,31 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "interface-prompt-list-question",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:31.501Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T09:58:51.194Z",
+      "name": "PromptListQuestion",
+      "doc_url": "https://tsed.dev/api/cli-prompts/types/interfaces/interface-prompt-list-question",
+      "package": "bd8c66ef-2215-43ce-ae71-be2d0b0e7867",
+      "versions": [
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "stable"
+      ],
+      "type": "interface",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-prompts/types/interfaces/interface-prompt-list-question.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-07T12:26:21.426Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

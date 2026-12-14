@@ -1,0 +1,33 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "function-is-valid-version",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:30.113Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T15:44:35.434Z",
+      "name": "isValidVersion",
+      "doc_url": "https://tsed.dev/api/cli-core/types/utils/function-is-valid-version",
+      "package": "c7461f62-25e2-4fcf-aeb0-cc8072cca724",
+      "versions": [
+        "7.10.0",
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "function",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-core/types/utils/function-is-valid-version.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-14T18:14:41.534Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collection": "maintainers",
+  "items": [
+    {
+      "id": "4a5dc012-6704-4eff-aee0-d8009419c054",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-07T16:00:40.573Z",
+      "user_updated": null,
+      "date_updated": "2026-12-14T18:00:41.850Z",
+      "username": "AlirezaAghaee1996",
+      "email": null,
+      "avatar": "https://avatars.githubusercontent.com/u/106393626?v=4",
+      "url": "https://github.com/AlirezaAghaee1996"
+    }
+  ],
+  "exportedAt": "2026-12-14T18:14:36.638Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

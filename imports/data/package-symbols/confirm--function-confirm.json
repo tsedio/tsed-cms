@@ -1,0 +1,33 @@
+{
+  "collection": "package_symbols",
+  "items": [
+    {
+      "id": "function-confirm",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-11-09T14:49:31.194Z",
+      "user_updated": null,
+      "date_updated": "2026-12-07T15:44:36.326Z",
+      "name": "confirm",
+      "doc_url": "https://tsed.dev/api/cli-prompts/types/fn/function-confirm",
+      "package": "bd8c66ef-2215-43ce-ae71-be2d0b0e7867",
+      "versions": [
+        "7.10.0",
+        "7.9.1"
+      ],
+      "deprecated": false,
+      "tags": [
+        "private",
+        "stable"
+      ],
+      "type": "function",
+      "markdown_url": "https://tsed.dev/ai/references/api/api/cli-prompts/types/fn/function-confirm.md",
+      "additional_doc_url": ""
+    }
+  ],
+  "exportedAt": "2026-12-14T18:14:41.441Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

@@ -105,6 +105,19 @@ describe("BenchmarksService", () => {
       expect(fastify.startup.latest).toBeGreaterThan(0);
       expect(fastify.startup.gap).not.toBeNull();
     });
+
+    it("should give a platform that the reference does not publish, without reference and gap", () => {
+      const fulmineRows = rows
+        .filter((row) => row.platform === "fastify" && row.target !== "8.44.1")
+        .map((row) => ({ ...row, platform: "fulmine", gap_rps: null, gap_cpu: null, gap_startup: null }));
+      const { platforms } = toBenchmarkComparison(baseRun, [...rows, ...fulmineRows], "8.44.12");
+      const fulmine = platforms[3]!;
+
+      expect(platforms.map((p) => p.platform)).toEqual(["express", "koa", "fastify", "fulmine"]);
+      expect(fulmine.hello).toEqual({ ...platforms[2]!.hello, reference: null });
+      expect(fulmine.routes.map((r) => r.gap)).toEqual(fulmine.routes.map(() => ({ rps: null, cpu: null })));
+      expect(fulmine.startup).toMatchObject({ reference: null, gap: null });
+    });
   });
 
   describe("getLatestComparison()", () => {

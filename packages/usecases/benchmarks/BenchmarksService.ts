@@ -18,7 +18,9 @@ export const DEFAULT_BRANCH = "production";
 const VERSION = /^\d+\.\d+\.\d+$/;
 const RUNS_PAGE_SIZE = 50;
 const ROUTES = ["hello", "users", "orders-create", "orders-list"] as const;
-const PLATFORMS = ["express", "koa", "fastify"] as const;
+/** Platforms the reference version publishes, the only ones the history can score */
+const REFERENCE_PLATFORMS = ["express", "koa", "fastify"] as const;
+const PLATFORMS = [...REFERENCE_PLATFORMS, "fulmine"] as const;
 
 const RELEASE_RUNS: Filter = { trigger: { _eq: "release" } };
 const MANUAL_RUNS: Filter = { _and: [{ trigger: { _eq: "workflow_dispatch" } }, { git_ref: { _eq: DEFAULT_BRANCH } }] };
@@ -261,7 +263,7 @@ export function toBenchmarkHistory(runs: BenchmarkRun[], rows: BenchmarkResult[]
         date: null,
         trigger: null,
         runUrl: null,
-        platforms: PLATFORMS.map((platform) => ({ platform, score: 0, routes: ROUTES.map((route) => ({ route, gap: null })) }))
+        platforms: REFERENCE_PLATFORMS.map((platform) => ({ platform, score: 0, routes: ROUTES.map((route) => ({ route, gap: null })) }))
       },
       ...versions.map((version) => {
         const run = selected.get(version)! as BenchmarkRun;
@@ -272,7 +274,7 @@ export function toBenchmarkHistory(runs: BenchmarkRun[], rows: BenchmarkResult[]
           date: run.date,
           trigger: run.trigger ?? null,
           runUrl: run.run_url ?? null,
-          platforms: PLATFORMS.filter((platform) => own.some((row) => row.platform === platform)).map((platform) => {
+          platforms: REFERENCE_PLATFORMS.filter((platform) => own.some((row) => row.platform === platform)).map((platform) => {
             const routes = ROUTES.map((route) => ({
               route,
               gap: gap(

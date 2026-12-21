@@ -1,0 +1,32 @@
+{
+  "collection": "packages",
+  "items": [
+    {
+      "id": "005adfd0-b7d8-4019-afb8-0286f221ecba",
+      "status": "published",
+      "sort": null,
+      "user_created": null,
+      "date_created": "2026-11-01T10:00:12.464Z",
+      "user_updated": null,
+      "date_updated": "2026-12-21T09:00:13.926Z",
+      "name": "@tsed/schema",
+      "icon": null,
+      "description": "JsonSchema module for Ts.ED Framework",
+      "tags": null,
+      "homepage": "https://github.com/tsedio/tsed/tree/production/packages/specs/schema",
+      "downloads": 141684,
+      "version": "8.53.1",
+      "repository": "git+https://github.com/tsedio/tsed.git",
+      "npm": "https://www.npmjs.com/package/@tsed/schema",
+      "stars": 3095,
+      "type": "official",
+      "bugs": "https://github.com/tsedio/tsed/issues",
+      "maintainers": []
+    }
+  ],
+  "exportedAt": "2026-12-21T09:56:43.497Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

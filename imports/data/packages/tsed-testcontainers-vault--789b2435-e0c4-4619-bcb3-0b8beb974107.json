@@ -1,0 +1,32 @@
+{
+  "collection": "packages",
+  "items": [
+    {
+      "id": "789b2435-e0c4-4619-bcb3-0b8beb974107",
+      "status": "published",
+      "sort": null,
+      "user_created": null,
+      "date_created": "2026-11-01T10:00:44.082Z",
+      "user_updated": null,
+      "date_updated": "2026-12-21T09:00:56.313Z",
+      "name": "@tsed/testcontainers-vault",
+      "icon": null,
+      "description": "A module to test Ts.ED code that use Vault as a secrets manager using Test Containers",
+      "tags": null,
+      "homepage": "https://github.com/tsedio/tsed/tree/production/packages/testcontainers/vault",
+      "downloads": 4936,
+      "version": "8.53.1",
+      "repository": "git+https://github.com/tsedio/tsed.git",
+      "npm": "https://www.npmjs.com/package/@tsed/testcontainers-vault",
+      "stars": 3095,
+      "type": "official",
+      "bugs": "https://github.com/tsedio/tsed/issues",
+      "maintainers": []
+    }
+  ],
+  "exportedAt": "2026-12-21T09:56:43.506Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

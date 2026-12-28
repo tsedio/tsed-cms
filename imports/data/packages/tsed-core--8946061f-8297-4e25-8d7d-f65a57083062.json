@@ -1,0 +1,32 @@
+{
+  "collection": "packages",
+  "items": [
+    {
+      "id": "8946061f-8297-4e25-8d7d-f65a57083062",
+      "status": "published",
+      "sort": null,
+      "user_created": null,
+      "date_created": "2026-11-01T10:00:12.786Z",
+      "user_updated": null,
+      "date_updated": "2026-12-28T10:00:11.637Z",
+      "name": "@tsed/core",
+      "icon": null,
+      "description": "Core module for Ts.ED Framework",
+      "tags": null,
+      "homepage": "https://github.com/tsedio/tsed/tree/production/packages/core",
+      "downloads": 192150,
+      "version": "8.53.6",
+      "repository": "git+https://github.com/tsedio/tsed.git",
+      "npm": "https://www.npmjs.com/package/@tsed/core",
+      "stars": 3099,
+      "type": "official",
+      "bugs": "https://github.com/tsedio/tsed/issues",
+      "maintainers": []
+    }
+  ],
+  "exportedAt": "2026-12-28T10:39:48.517Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

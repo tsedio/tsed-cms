@@ -1,0 +1,22 @@
+{
+  "collection": "maintainers",
+  "items": [
+    {
+      "id": "53509ef5-4da4-4731-a6c2-d101587a0b68",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-23T12:00:37.216Z",
+      "user_updated": null,
+      "date_updated": "2026-12-28T10:00:37.938Z",
+      "username": "ChetanChekuri",
+      "email": null,
+      "avatar": "https://avatars.githubusercontent.com/u/352650497?v=4",
+      "url": "https://github.com/ChetanChekuri"
+    }
+  ],
+  "exportedAt": "2026-12-28T10:39:46.236Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

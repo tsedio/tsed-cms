@@ -1,0 +1,22 @@
+{
+  "collection": "maintainers",
+  "items": [
+    {
+      "id": "9bd96001-fa4d-47b5-9392-2f720a181729",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-24T10:00:45.331Z",
+      "user_updated": null,
+      "date_updated": "2026-12-28T10:00:46.094Z",
+      "username": "inj-src",
+      "email": null,
+      "avatar": "https://avatars.githubusercontent.com/u/70686481?v=4",
+      "url": "https://github.com/inj-src"
+    }
+  ],
+  "exportedAt": "2026-12-28T10:39:46.248Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

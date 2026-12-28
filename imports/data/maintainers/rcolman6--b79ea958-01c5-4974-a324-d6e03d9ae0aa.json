@@ -1,0 +1,22 @@
+{
+  "collection": "maintainers",
+  "items": [
+    {
+      "id": "b79ea958-01c5-4974-a324-d6e03d9ae0aa",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-26T20:00:25.734Z",
+      "user_updated": null,
+      "date_updated": "2026-12-28T10:00:26.366Z",
+      "username": "rcolman6",
+      "email": null,
+      "avatar": "https://avatars.githubusercontent.com/u/171962346?v=4",
+      "url": "https://github.com/rcolman6"
+    }
+  ],
+  "exportedAt": "2026-12-28T10:39:46.267Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

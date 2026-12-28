@@ -1,0 +1,22 @@
+{
+  "collection": "maintainers",
+  "items": [
+    {
+      "id": "d921cfff-077e-4623-bec1-6f1d10d0f640",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-23T15:00:25.881Z",
+      "user_updated": null,
+      "date_updated": "2026-12-28T10:00:26.094Z",
+      "username": "RamiNoodle733",
+      "email": "ramiabdelrazzaq@gmail.com",
+      "avatar": "https://avatars.githubusercontent.com/u/117773986?v=4",
+      "url": "https://github.com/RamiNoodle733"
+    }
+  ],
+  "exportedAt": "2026-12-28T10:39:46.267Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

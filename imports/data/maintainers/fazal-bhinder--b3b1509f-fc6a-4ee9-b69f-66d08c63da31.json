@@ -1,0 +1,22 @@
+{
+  "collection": "maintainers",
+  "items": [
+    {
+      "id": "b3b1509f-fc6a-4ee9-b69f-66d08c63da31",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-24T10:00:47.638Z",
+      "user_updated": null,
+      "date_updated": "2026-12-28T10:00:48.408Z",
+      "username": "fazal-bhinder",
+      "email": null,
+      "avatar": "https://avatars.githubusercontent.com/u/163873947?v=4",
+      "url": "https://github.com/fazal-bhinder"
+    }
+  ],
+  "exportedAt": "2026-12-28T10:39:46.243Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}

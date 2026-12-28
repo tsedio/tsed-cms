@@ -1,0 +1,22 @@
+{
+  "collection": "maintainers",
+  "items": [
+    {
+      "id": "555068f3-3ed5-414c-8178-a91ed10f74a3",
+      "status": "published",
+      "user_created": null,
+      "date_created": "2026-12-24T10:00:15.221Z",
+      "user_updated": null,
+      "date_updated": "2026-12-28T10:00:15.368Z",
+      "username": "Kelpy2004",
+      "email": null,
+      "avatar": "https://avatars.githubusercontent.com/u/138711717?v=4",
+      "url": "https://github.com/Kelpy2004"
+    }
+  ],
+  "exportedAt": "2026-12-28T10:39:46.252Z",
+  "options": {
+    "includeRelatedCollections": false,
+    "relatedCollectionDepth": 1
+  }
+}
